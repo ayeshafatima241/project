@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CyberAI</title>
+    <link rel="stylesheet" href="navbar.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #050816;
+            color: #d5e1f5;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(3, 8, 25, 0.95);
+            border-bottom: 1px solid #00eaff;
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #00eaff;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        /* Fixed: display flex lagaya taake dropdown ek hi line mein rahe */
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00eaff;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-list {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 25px;
+            min-width: 210px;
+            padding-top: 10px;
+            background: #0b1728;
+            border: 1px solid #203a55;
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        .dropdown-list a {
+            display: block;
+            margin-left: 0;
+            padding: 12px 15px;
+            white-space: nowrap;
+        }
+
+        .dropdown:hover .dropdown-list,
+        .dropdown:focus-within .dropdown-list {
+            display: block;
+        }
+
+        .contact-section {
+            padding: 80px 8%;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-header h1 {
+            font-size: 48px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .section-header h1 span {
+            color: #00eaff;
+        }
+
+        .section-header p {
+            color: #b7c5db;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .contact-wrapper {
+            display: flex;
+            gap: 50px;
+            align-items: flex-start;
+        }
+
+        .contact-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .info-card {
+            background: linear-gradient(145deg, #101b35, #080d20);
+            border: 1px solid #173c5c;
+            border-radius: 10px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            border-color: #00eaff;
+            box-shadow: 0 0 20px rgba(0, 234, 255, 0.15);
+        }
+
+        .info-card h3 {
+            color: #00eaff;
+            font-size: 20px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .info-card p {
+            color: #c2cde0;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .contact-form-container {
+            flex: 1.2;
+            background: linear-gradient(145deg, #0a1128, #050816);
+            border: 1px solid #173c5c;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0, 234, 255, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            color: white;
+            font-size: 14px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            background: #101b35;
+            border: 1px solid #173c5c;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #00eaff;
+            box-shadow: 0 0 10px rgba(0, 234, 255, 0.2);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: transparent;
+            color: #00eaff;
+            border: 2px solid #00eaff;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .submit-btn:hover {
+            background: #00eaff;
+            color: #050816;
+            box-shadow: 0 0 20px rgba(0, 234, 255, 0.4);
+        }
+
+        footer {
+            background: #030817;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #173c5c;
+        }
+
+        footer h2 {
+            color: #00eaff;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .footer-links a:hover {
+            color: #00eaff;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+
+        .facebook-link {
+            background: #1877F2;
+        }
+
+        .youtube-link {
+            background: #FF0000;
+        }
+
+        .social-links a:hover {
+            opacity: 0.8;
+        }
+
+        footer p {
+            color: #b7c5db;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="left-header">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+        <!-- Side Menubar (All Pages Links) -->
+        <div class="side-menu">
+            <label for="menu-toggle" class="close-btn">✖ Close</label>
+            <h3>CyberAI Navigation</h3>
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About Us</a>
+            <a href="ourservices.html">🛠️ Our Services</a>
+            <a href="aitools.html">🤖 AI Security Tools</a>
+            <a href="ethicalhacking.html">🛡️ Ethical Hacking</a>
+            <a href="digitalforensies.html">🔍 Digital Forensies</a>
+            <a href="cyberlaws.html">⚖️ Cyber Laws</a>
+            <a href="cybernews.html">📰 Latest Cyber News</a>
+            <a href="faq.html">❓ FAQ</a>
+            <a href="contactus.html">📞 Contact Us</a>
+           
+        </div>
+
+        <div class="logo">CyberAI</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- First Dropdown: Services -->
+        <div class="dropdown">
+            <a href="ourservices.html">Services ▾</a>
+            <div class="dropdown-list">
+                <a href="threatdetection.html">Threat Detection</a>
+                <a href="mlware.html">Malware Detection</a>
+                <a href="dataprotection.html">Data Protection</a>
+                <a href="pishingawareness.html">Phishing Awareness</a>
+                <a href="cybersafetytips.html">Cyber Safety Tips</a>
+                <a href="privacyprotection.html">Privacy Protection</a>
+            </div>
+        </div>
+
+        <!-- Second Dropdown: Securities & Topics -->
+        <div class="dropdown">
+            <a href="explore.html">explore ▾</a>
+            <div class="dropdown-list">
+                <a href="networkscurity.html">Network Security</a>
+                <a href="cloudsecurity.html">Cloud Security</a>
+                <a href="emailsecurity.html">Email Security</a>
+                <a href="firewalsecurity.html">Firewall Security</a>
+                <a href="pasword.html">Password Security</a>
+                <a href="ethicalhacking.html">Ethical Hacking</a>
+                <a href="digitalforensies.html">Digital Forensics</a>
+                <a href="aitools.html">AI Tools</a>
+                <a href="cyberlaws.html">Cyber Laws</a>
+                <a href="cybernews.html">Latest Cyber News</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+
+        <a href="contactus.html">Contact</a>
+        
+        
+    </nav>
+</header>
+
+    <section class="contact-section">
+        <div class="section-header">
+            <h1>Contact <span>Us</span></h1>
+            <p>Get in touch with our security experts to shield your infrastructure from next-gen cyber threats.</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>HQ Address</h3>
+                    <p>Sec 42, Cyber Hub Tech Enclave, Cloud City, CC 94105</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Secure Email</h3>  
+                    <p>protocols@cyberai.tech<br>support@cyberai.tech</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Direct Line</h3>
+                    <p>+1 (555) 019-2831<br>+1 (555) 019-2832</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Operator / Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Secure Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Inquiry Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Enter subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+                    </div>
+
+                    <button type="submit" name="send_msg" class="submit-btn">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer>
+    <h2>CyberAI</h2>
+    <p class="tagline">Smart Cyber Security for a Safer Digital Future</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ourservices.html">Services</a>
+        <a href="contactus.html">Contact</a>
+    </div>
+
+    <div class="footer-channels">
+        <a href="https://sans.edu" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            <span>SANS StormCast (Threat Feed)</span>
+        </a>
+
+        <a href="https://thecyberwire.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            <span>The CyberWire (Briefing Hub)</span>
+        </a>
+
+        <a href="https://kaspersky.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+            <span>Malware Attack Radar (Live Map)</span>
+        </a>
+    </div>
+
+    <!-- Social Section (From Image 2) -->
+    <p class="social-title">Learn More About Cyber Security</p>
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" class="facebook-link">Facebook</a>
+        <a href="https://youtube.com" target="_blank" class="youtube-link">YouTube</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 CyberAI | Smart Security for a Safer Digital Future. All rights reserved.
+    </p>
+</footer>  
+
+
+</body></html>
+
+
+
+
+
+

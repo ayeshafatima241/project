@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Security Explanation | CyberAI</title>
+ <link rel="stylesheet" href="navbar.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07111f;
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* Same Navigation Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #0b1728;
+            border-bottom: 1px solid #193657;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-list {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 210px;
+            padding-top: 10px;
+            background: #0b1728;
+            border: 1px solid #203a55;
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        .dropdown-list a {
+            display: block;
+            padding: 12px 15px;
+            white-space: nowrap;
+        }
+
+        .dropdown:hover .dropdown-list {
+            display: block;
+        }
+
+        .dropdown-list a:hover {
+            background: #12304a;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #38bdf8;
+            color: #07111f;
+        }
+
+        /* Simple Centered Content Container */
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* AI Security Main Info Div */
+        .intro-box {
+            background: #0b1728;
+            border: 1px solid #193657;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+
+        .intro-box h1 {
+            color: #38bdf8;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .intro-box p {
+            color: #bdc9d8;
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        /* Sub-sections / Threat Explanation Divs */
+        .explanation-div {
+            background: #10243b;
+            border-left: 4px solid #38bdf8;
+            border-radius: 0 12px 12px 0;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .explanation-div h2 {
+            color: #38bdf8;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .explanation-div p {
+            color: #bdc9d8;
+            font-size: 15px;
+        }
+.explanation-div video {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+    border: 1px solid #38bdf8;
+}
+        /* Simple Footer */
+        footer {
+            background: #080d1b;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid #12364e;
+            margin-top: 80px;
+        }
+
+        footer p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+
+<header>
+    <div class="left-header">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+        <!-- Side Menubar (All Pages Links) -->
+        <div class="side-menu">
+            <label for="menu-toggle" class="close-btn">✖ Close</label>
+            <h3>CyberAI Navigation</h3>
+            <a href="index.html">🏠 home</a>
+            <a href="about.html">ℹ️ about Us</a>
+            <a href="ourservices.html">🛠️ Our Services</a>
+            <a href="aitools.html">🤖 aI Security Tools</a>
+            <a href="ethicalhacking.html">🛡️ ethical Hacking</a>
+            <a href="digitalforensies.html">🔍 Digital Forensies</a>
+            <a href="cyberlaws.html">⚖️ cyber Laws</a>
+            <a href="cybernews.html">📰 latest Cyber News</a>
+            <a href="faq.html">❓ FAQ</a>
+            <a href="contactus.html">📞 contact Us</a>
+            
+        
+        </div>
+
+        <div class="logo">CyberAI</div>
+    </div>
+
+    <nav>
+        <a href="index.html"><h2></h2>Home</a>
+        <a href="about.html">about</a>
+
+        <!-- First Dropdown: Services -->
+        <div class="dropdown">
+            <a href="ourservices.html">services ▾</a>
+            <div class="dropdown-list">
+                <a href="threatdetection.html">threat Detection</a>
+                <a href="mlware.html">Malware detection</a>
+                <a href="dataprotection.html">data Protection</a>
+                <a href="pishingawareness.html">phishing Awareness</a>
+                <a href="cybersafetytips.html">cyber Safety Tips</a>
+                <a href="privacyprotection.html">privacy Protection</a>
+            </div>
+        </div>
+
+        <!-- Second Dropdown: Securities & Topics -->
+        <div class="dropdown">
+            <a href="explore.html">securities & Topics ▾</a>
+            <div class="dropdown-list">
+                <a href="networkscurity.html">network Security</a>
+                <a href="cloudsecurity.html">cloud Security</a>
+                <a href="emailsecurity.html">email Security</a>
+                <a href="firewalsecurity.html">firewall Security</a>
+                <a href="pasword.html">Password security</a>
+                <a href="ethicalhacking.html">ethical Hacking</a>
+                <a href="digitalforensies.html">digital Forensics</a>
+                <a href="aitools.html">aI Tools</a>
+                <a href="cyberlaws.html">cyber Laws</a>
+                <a href="cybernews.html">latest Cyber News</a>
+                <a href="faq.html">fAQ</a>
+            </div>
+        </div>
+
+        <a href="contactus.html">Contact</a>
+        
+        
+    </nav>
+</header>
+    <!-- Main Content Area -->
+    <main class="container">
+        
+        <!-- Main AI Security Explanation Div -->
+        <div class="intro-box">
+            <h1>What is AI Security?</h1>
+            <p>AI Security ka matlab hai Artificial Intelligence systems, Large Language Models (LLMs), aur data pipelines ko cyber attacks aur galat istemaal se mehfooz rakhna.</p>
+            <p>Jaise traditional cybersecurity computer networks ko bachati hai, waise hi AI Security yeh ensure karti hai ki aapka AI model sahi kaam kare aur koi usko manipulate ya hack na kar sake.</p>
+        </div>
+
+        <!-- Threat 1 Explanation Div -->
+         <div class="explanation-div">
+
+    <h2>1. Prompt Injection Defense</h2>
+
+    <video controls>
+        <source src="173103-848555583_medium (1).mp4" type="video/mp4">
+    </video>
+
+</div>
+       <div class="explanation-div">
+
+    <h2>2. Data Leakage Prevention</h2>
+
+    <video controls>
+        <source src="istockphoto-879031662-640_adpp_is.mp4" type="video/mp4">
+    </video>
+
+</div>
+       <div class="explanation-div">
+
+    <h2>3. Cyber Threat Safeguards</h2>
+
+    <video controls>
+        <source src="istockphoto-2154372302-640_adpp_is.mp4" type="video/mp4">
+    </video>
+
+</div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CyberAI Inc. Simple & Secure AI Solutions.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+

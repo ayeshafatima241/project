@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Quiz | CyberAI</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="cyber-quiz.css">
+</head>
+<body>
+
+    <!-- Master Header -->
+    <header>
+        <div class="left-header">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+            <div class="side-menu">
+                <label for="menu-toggle" class="close-btn">✖ Close</label>
+                <h3>CyberAI Navigation</h3>
+                <a href="index.html">🏠 Home</a>
+                <a href="about.html">ℹ️ About Us</a>
+                <a href="ourservices.html">🛠️ Our Services</a>
+                <a href="aitools.html">🤖 AI Security Tools</a>
+                <a href="ethicalhacking.html">🛡️ Ethical Hacking</a>
+                <a href="digitalforensies.html">🔍 Digital Forensies</a>
+                <a href="cyberlaws.html">⚖️ Cyber Laws</a>
+                <a href="casestudies.html">📂 Case Studies</a>
+                <a href="cyberquiz.html">🧠 Cyber Quiz</a>
+                <a href="cybernews.html">📰 Latest Cyber News</a>
+                <a href="faq.html">❓ FAQ</a>
+                <a href="contactus.html">📞 Contact Us</a>
+               </div>
+
+            <div class="logo">CyberAI</div>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+
+            <div class="dropdown">
+                <a href="ourservices.html">Services ▾</a>
+                <div class="dropdown-list">
+                    <a href="threatdetection.html">Threat Detection</a>
+                    <a href="mlware.html">Malware Detection</a>
+                    <a href="dataprotection.html">Data Protection</a>
+                    <a href="pishingawareness.html">Phishing Awareness</a>
+                    <a href="networkscurity.html">Network Security</a>
+                    <a href="cloudsecurity.html">Cloud Security</a>
+                    <a href="emailsecurity.html">Email Security</a>
+                    <a href="firewalsecurity.html">Firewall Security</a>
+                    <a href="pasword.html">Password Security</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="explore.html">explore ▾</a>
+                <div class="dropdown-list">
+                    <a href="aitools.html">AI Security Tools</a>
+                    <a href="ethicalhacking.html">Ethical Hacking</a>
+                    <a href="digitalforensies.html">Digital Forensies</a>
+                    <a href="cyberlaws.html">Cyber Laws</a>
+                    <a href="casestudies.html">Case Studies</a>
+                    <a href="cyberquiz.html">Cyber Quiz</a>
+                    <a href="cybernews.html">Latest Cyber News</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+            </div>
+
+            <a href="contactus.html">Contact</a>
+            
+            
+        </nav>
+    </header>
+
+    <!-- Top Banner -->
+    <section class="banner">
+        <h1>Test Your <span>Cyber Awareness</span></h1>
+        <p>Answer 5 quick questions to check how well you can protect yourself from hackers and online scams.</p>
+    </section>
+
+    <!-- Quiz Container -->
+    <div class="quiz-box">
+        
+        <div class="question">
+            <h3>1. Which of the following is the strongest password?</h3>
+            <label><input type="radio" name="q1" value="0"> Ali12345</label>
+            <label><input type="radio" name="q1" value="1"> K9#mP2$vL8@q</label>
+            <label><input type="radio" name="q1" value="0"> Pakistan1947</label>
+        </div>
+
+        <div class="question">
+            <h3>2. Someone calls claiming to be from your bank and asks for your SMS OTP code. What should you do?</h3>
+            <label><input type="radio" name="q2" value="0"> Tell them the code quickly</label>
+            <label><input type="radio" name="q2" value="1"> Hang up immediately and never share the OTP</label>
+            <label><input type="radio" name="q2" value="0"> Send the code via WhatsApp</label>
+        </div>
+
+        <div class="question">
+            <h3>3. What does "Phishing" mean in cybersecurity?</h3>
+            <label><input type="radio" name="q3" value="1"> Sending fake emails or links to steal passwords and money</label>
+            <label><input type="radio" name="q3" value="0"> Cleaning dust from a computer</label>
+            <label><input type="radio" name="q3" value="0"> Speeding up Wi-Fi internet</label>
+        </div>
+
+        <div class="question">
+            <h3>4. What is the safest way to use free Public Wi-Fi at an airport or cafe?</h3>
+            <label><input type="radio" name="q4" value="0"> Open mobile banking apps immediately</label>
+            <label><input type="radio" name="q4" value="1"> Use a VPN and avoid entering passwords</label>
+            <label><input type="radio" name="q4" value="0"> Turn off your antivirus</label>
+        </div>
+
+        <div class="question">
+            <h3>5. What is Two-Factor Authentication (2FA)?</h3>
+            <label><input type="radio" name="q5" value="0"> Using two different laptops</label>
+            <label><input type="radio" name="q5" value="1"> Adding a second security step (like an SMS code) after your password</label>
+            <label><input type="radio" name="q5" value="0"> Writing your password twice</label>
+        </div>
+
+        <button type="button" class="check-btn" onclick="checkQuiz()">Submit Quiz & Check Score</button>
+
+        <!-- Result Box -->
+        <div id="result-box" class="result-box"></div>
+
+    </div>
+
+        <!-- Footer -->
+<footer>
+    <h2>CyberAI</h2>
+    <p class="tagline">Smart Cyber Security for a Safer Digital Future</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ourservices.html">Services</a>
+        <a href="contactus.html">Contact</a>
+    </div>
+
+    <div class="footer-channels">
+        <a href="https://sans.edu" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            <span>SANS StormCast (Threat Feed)</span>
+        </a>
+
+        <a href="https://thecyberwire.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            <span>The CyberWire (Briefing Hub)</span>
+        </a>
+
+        <a href="https://kaspersky.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+            <span>Malware Attack Radar (Live Map)</span>
+        </a>
+    </div>
+
+    <!-- Social Section (From Image 2) -->
+    <p class="social-title">Learn More About Cyber Security</p>
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" class="facebook-link">Facebook</a>
+        <a href="https://youtube.com" target="_blank" class="youtube-link">YouTube</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 CyberAI | Smart Security for a Safer Digital Future. All rights reserved.
+    </p>
+</footer>  
+
+    <!-- Simple Quiz Score Script -->
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            for (let i = 1; i <= 5; i++) {
+                let ans = document.querySelector('input[name="q' + i + '"]:checked');
+                if (ans) {
+                    score += parseInt(ans.value);
+                }
+            }
+
+            let resBox = document.getElementById("result-box");
+            resBox.style.display = "block";
+
+            if (score >= 4) {
+                resBox.innerHTML = "🎉 Your Score: " + score + " / 5 — Excellent! You are a Cyber Smart User!";
+            } else if (score >= 2) {
+                resBox.innerHTML = "👍 Your Score: " + score + " / 5 — Good effort! Review our Cyber Safety Tips to stay safer.";
+            } else {
+                resBox.innerHTML = "⚠️ Your Score: " + score + " / 5 — Be careful! Hackers can easily trick you. Read our guides!";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+

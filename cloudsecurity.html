@@ -1,0 +1,386 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Security | CyberAI</title>
+ <link rel="stylesheet" href="navbar.css">
+    <style>
+        /* 1. Basic Setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #07111f;
+            color: white;
+        }
+
+        /* 2. Header & Dropdown */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0b1728;
+            border-bottom: 1px solid #193657;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-list {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 210px;
+            background: #0b1728;
+            border: 1px solid #203a55;
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        .dropdown-list a {
+            display: block;
+            padding: 10px 15px;
+        }
+
+        .dropdown-list a:hover {
+            background: #12304a;
+        }
+
+        .dropdown:hover .dropdown-list {
+            display: block;
+        }
+
+        /* 3. Top Banner */
+        .banner {
+            text-align: center;
+            padding: 60px 8%;
+            background: #0d1d34;
+            border-bottom: 1px solid #193657;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .banner span {
+            color: #38bdf8;
+        }
+
+        .banner p {
+            color: #cbd5e1;
+            max-width: 680px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* 4. Cards Section with Images */
+        .container {
+            max-width: 1050px;
+            margin: 50px auto;
+            padding: 0 5%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .card-grid {
+            display: flex;
+            gap: 25px;
+        }
+
+        .card {
+            flex: 1;
+            background: #0b1728;
+            border: 2px solid #1e3a5f;
+            border-radius: 80px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-text {
+            padding: 25px;
+        }
+
+        .card-text h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .card-text p {
+            color: #cbd5e1;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* 5. NEW SECTION: 2-Column Info Boxes */
+        .info-row {
+            display: flex;
+            gap: 25px;
+        }
+
+        .info-box {
+            flex: 1;
+            background: #0d1d34;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #1e3a5f;
+        }
+
+        .info-box h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .info-box p {
+            color: #cbd5e1;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        /* 6. NEW SECTION: Safety Tips List */
+        .tips-box {
+            background: #0b1728;
+            padding: 25px 30px;
+            border-radius: 12px;
+            border-left: 5px solid #38bdf8;
+        }
+
+        .tips-box ul {
+            margin-left: 20px;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0b1728;
+            margin-top: 50px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="left-header">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+        <!-- Side Menubar (All Pages Links) -->
+        <div class="side-menu">
+            <label for="menu-toggle" class="close-btn">✖ Close</label>
+            <h3>CyberAI Navigation</h3>
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About Us</a>
+            <a href="ourservices.html">🛠️ Our Services</a>
+            <a href="aitools.html">🤖 AI Security Tools</a>
+            <a href="ethicalhacking.html">🛡️ Ethical Hacking</a>
+            <a href="digitalforensies.html">🔍 Digital Forensies</a>
+            <a href="cyberlaws.html">⚖️ Cyber Laws</a>
+            <a href="cybernews.html">📰 Latest Cyber News</a>
+            <a href="faq.html">❓ FAQ</a>
+            <a href="contactus.html">📞 Contact Us</a>
+           
+        </div>
+
+        <div class="logo">CyberAI</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- First Dropdown: Services -->
+        <div class="dropdown">
+            <a href="ourservices.html">Services ▾</a>
+            <div class="dropdown-list">
+                <a href="threatdetection.html">Threat Detection</a>
+                <a href="mlware.html">Malware Detection</a>
+                <a href="dataprotection.html">Data Protection</a>
+                <a href="pishingawareness.html">Phishing Awareness</a>
+                <a href="cybersafetytips.html">Cyber Safety Tips</a>
+                <a href="privacyprotection.html">Privacy Protection</a>
+            </div>
+        </div>
+
+        <!-- Second Dropdown: Securities & Topics -->
+        <div class="dropdown">
+            <a href="explore.html">explore▾</a>
+            <div class="dropdown-list">
+                <a href="networkscurity.html">Network Security</a>
+                <a href="cloudsecurity.html">Cloud Security</a>
+                <a href="emailsecurity.html">Email Security</a>
+                <a href="firewalsecurity.html">Firewall Security</a>
+                <a href="pasword.html">Password Security</a>
+                <a href="ethicalhacking.html">Ethical Hacking</a>
+                <a href="digitalforensies.html">Digital Forensics</a>
+                <a href="aitools.html">AI Tools</a>
+                <a href="cyberlaws.html">Cyber Laws</a>
+                <a href="cybernews.html">Latest Cyber News</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+
+        <a href="contactus.html">Contact</a>
+        
+        
+    </nav>
+</header>
+
+    <section class="banner">
+        <h1>Smart <span>Cloud Security</span></h1>
+        <p>Cloud security protects your online files, databases, and applications stored on cloud servers like Google Drive, AWS, and Microsoft Azure.</p>
+    </section>
+
+    <div class="container">
+        <h2>Core Cloud Security Features</h2>
+
+        <div class="card-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="images (22).jpg" alt="Data Encryption">
+                <div class="card-text">
+                    <h3>Data Encryption</h3>
+                    <p>Your files are converted into secret code before uploading so hackers cannot read your private documents.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="images (19).jpg" alt="Cloud Backup">
+                <div class="card-text">
+                    <h3>Automatic Backups</h3>
+                    <p>Regular backups keep your data safe even if your computer crashes or gets attacked by ransomware.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="images (20).jpg" alt="Access Control">
+                <div class="card-text">
+                    <h3>Access Control</h3>
+                    <p>Only authorized users with verified login credentials can open, edit, or download sensitive cloud files.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW SECTION 1: Cloud Risks vs Protection -->
+    <div class="container">
+        <h2>Why Cloud Security Matters</h2>
+        <div class="info-row">
+            <div class="info-box">
+                <h3>Data Leak Prevention</h3>
+                <p>Without proper settings, shared cloud folders can become public on the internet. Cloud security ensures private photos and documents stay hidden from strangers.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>24/7 Server Monitoring</h3>
+                <p>AI tools continuously watch cloud servers for unusual login attempts and block hackers before they can steal or delete any files.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW SECTION 2: Simple User Tips -->
+    <div class="container">
+        <h2>3 Easy Ways to Secure Your Cloud</h2>
+        <div class="tips-box">
+            <ul>
+                <li><strong>Turn On Two-Factor Authentication (2FA):</strong> Always use an OTP code along with your password on Google Drive or iCloud.</li>
+                <li><strong>Check Link Sharing Permissions:</strong> Never leave personal files set to "Anyone with the link can edit."</li>
+                <li><strong>Keep Regular Offline Copies:</strong> Save a backup of your most important university or office files on a USB drive too.</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Footer -->
+<footer>
+    <h2>CyberAI</h2>
+    <p class="tagline">Smart Cyber Security for a Safer Digital Future</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ourservices.html">Services</a>
+        <a href="contactus.html">Contact</a>
+    </div>
+
+    <div class="footer-channels">
+        <a href="https://sans.edu" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            <span>SANS StormCast (Threat Feed)</span>
+        </a>
+
+        <a href="https://thecyberwire.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            <span>The CyberWire (Briefing Hub)</span>
+        </a>
+
+        <a href="https://kaspersky.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+            <span>Malware Attack Radar (Live Map)</span>
+        </a>
+    </div>
+
+    <!-- Social Section (From Image 2) -->
+    <p class="social-title">Learn More About Cyber Security</p>
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" class="facebook-link">Facebook</a>
+        <a href="https://youtube.com" target="_blank" class="youtube-link">YouTube</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 CyberAI | Smart Security for a Safer Digital Future. All rights reserved.
+    </p>
+</footer>  
+
+</body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,912 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Protection | CyberAI</title>
+    <link rel="stylesheet" href="navbar.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07111f;
+            color: white;
+        }
+
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #0b1728;
+            border-bottom: 1px solid #193657;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-list {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 210px;
+            padding-top: 10px;
+            background: #0b1728;
+            border: 1px solid #203a55;
+            border-radius: 6px;
+            z-index: 1000;
+        }
+
+        .dropdown-list a {
+            display: block;
+            padding: 12px 15px;
+            white-space: nowrap;
+        }
+
+        .dropdown:hover .dropdown-list,
+        .dropdown:focus-within .dropdown-list {
+            display: block;
+        }
+
+        .dropdown-list a:hover {
+            background: #12304a;
+        }
+
+        /* Main Banner */
+        .banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 65px 8%;
+            min-height: 450px;
+            background: linear-gradient(120deg, #07111f, #102e4c);
+        }
+
+        .banner-content {
+            max-width: 570px;
+        }
+
+        .tagline {
+            color: #38bdf8;
+            letter-spacing: 3px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .banner h1 {
+            font-size: 46px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .banner h1 span {
+            color: #38bdf8;
+        }
+
+        .banner p {
+            color: #bdc9d8;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            padding: 14px 24px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #38bdf8;
+            color: #07111f;
+        }
+
+        .banner-image {
+            width: 420px;
+            height: 310px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 2px solid #12618b;
+            box-shadow: 0 0 30px #0284c744;
+        }
+
+        .banner-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Importance Section */
+        .importance {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .importance h2,
+        .types h2,
+        .tips h2 {
+            color: #38bdf8;
+            font-size: 34px;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: #bdc9d8;
+            line-height: 1.8;
+        }
+
+        .importance-boxes {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .importance-box {
+            flex: 1;
+            min-width: 200px;
+            padding: 30px 20px;
+            background: #10243b;
+            border-radius: 12px;
+            border-bottom: 4px solid #38bdf8;
+        }
+
+        .importance-box .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .importance-box h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .importance-box p {
+            color: #bdc9d8;
+            line-height: 1.7;
+        }
+
+        /* Types Section */
+        .types {
+            padding: 65px 8%;
+            background: #0b1728;
+            text-align: center;
+        }
+
+        .type-row {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #10243b;
+            border-radius: 12px;
+            text-align: left;
+            border: 1px solid #1e5277;
+        }
+
+        .type-row img {
+            width: 180px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+.type-row:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+        .type-content h3 {
+            color: #38bdf8;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .type-content p {
+            color: #bdc9d8;
+            line-height: 1.8;
+        }
+
+        /* Protection Process */
+        .process {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .process h2 {
+            color: #38bdf8;
+            font-size: 34px;
+            margin-bottom: 18px;
+        }
+
+        .process-list {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 15px;
+            margin-top: 45px;
+        }
+
+        .process-item {
+            flex: 1;
+            padding: 25px 15px;
+            background: #10243b;
+            border: 1px solid #1e5277;
+            border-radius: 12px;
+        }
+
+        .process-item .number {
+            font-size: 30px;
+            font-weight: bold;
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .process-item h3 {
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .process-item p {
+            color: #bdc9d8;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        /* Safety Tips */
+        .tips {
+            padding: 65px 8%;
+            background: #0b1728;
+            text-align: center;
+        }
+
+        .tips-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .tip-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 330px;
+            padding: 28px;
+            background: #10243b;
+            border-radius: 12px;
+            border: 1px solid #1e5277;
+            text-align: left;
+        }
+
+        .tip-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .tip-card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .tip-card p {
+            color: #bdc9d8;
+            line-height: 1.7;
+        }
+
+        /* Final Message */
+        .final-message {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 40px 25px;
+            text-align: center;
+            background: linear-gradient(120deg, #10243b, #123d66);
+            border-radius: 15px;
+            border: 1px solid #12618b;
+        }
+
+        .final-message h2 {
+            color: #38bdf8;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .final-message p {
+            color: #bdc9d8;
+            line-height: 1.8;
+            margin-bottom: 22px;
+        }
+
+        /* Footer */
+        footer {
+            background: #080d1b;
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 2px solid #12364e;
+        }
+
+        footer h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 12px;
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: #38bdf8;
+        }
+
+        footer p {
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+                /* Channels ke layout ko set karne ke liye */
+        .footer-channels {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+.channel-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #00e5ff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+    
+    
+}
+
+.channel-link:hover {
+    color: white;
+}
+
+
+.channel-link svg {
+    width: 20px;
+    height: 20px;
+    fill: #00e5ff;
+    transition: 0.3s;
+}
+.channel-link:hover svg {
+    fill: white;
+}
+        /* Mobile Layout */
+        @media (max-width: 800px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .banner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .banner h1 {
+                font-size: 35px;
+            }
+
+            .banner-image {
+                width: 100%;
+                max-width: 420px;
+            }
+
+            .type-row {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .type-row img {
+                width: 100%;
+                height: 200px;
+            }
+
+            .process-list {
+                flex-wrap: wrap;
+            }
+
+            .process-item {
+                min-width: 200px;
+            }
+
+            .final-message {
+                margin: 35px 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="left-header">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+        <!-- Side Menubar (All Pages Links) -->
+        <div class="side-menu">
+            <label for="menu-toggle" class="close-btn">✖ Close</label>
+            <h3>CyberAI Navigation</h3>
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About Us</a>
+            <a href="ourservices.html">🛠️ Our Services</a>
+            <a href="aitools.html">🤖 AI Security Tools</a>
+            <a href="ethicalhacking.html">🛡️ Ethical Hacking</a>
+            <a href="digitalforensies.html">🔍 Digital Forensies</a>
+            <a href="cyberlaws.html">⚖️ Cyber Laws</a>
+            <a href="cybernews.html">📰 Latest Cyber News</a>
+            <a href="faq.html">❓ FAQ</a>
+            <a href="contactus.html">📞 Contact Us</a>
+            </div>
+
+        <div class="logo">CyberAI</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- First Dropdown: Services -->
+        <div class="dropdown">
+            <a href="ourservices.html">Services ▾</a>
+            <div class="dropdown-list">
+                <a href="threatdetection.html">Threat Detection</a>
+                <a href="mlware.html">Malware Detection</a>
+                <a href="dataprotection.html">Data Protection</a>
+                <a href="pishingawareness.html">Phishing Awareness</a>
+                <a href="cybersafetytips.html">Cyber Safety Tips</a>
+                <a href="privacyprotection.html">Privacy Protection</a>
+            </div>
+        </div>
+
+        <!-- Second Dropdown: Securities & Topics -->
+        <div class="dropdown">
+            <a href="explore.html">explore ▾</a>
+            <div class="dropdown-list">
+                <a href="networkscurity.html">Network Security</a>
+                <a href="cloudsecurity.html">Cloud Security</a>
+                <a href="emailsecurity.html">Email Security</a>
+                <a href="firewalsecurity.html">Firewall Security</a>
+                <a href="pasword.html">Password Security</a>
+                <a href="ethicalhacking.html">Ethical Hacking</a>
+                <a href="digitalforensies.html">Digital Forensies</a>
+                <a href="aitools.html">AI Tools</a>
+                <a href="cyberlaws.html">Cyber Laws</a>
+                <a href="cybernews.html">Latest Cyber News</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+
+        <a href="contactus.html">Contact</a>
+        
+        
+    </nav>
+</header>
+
+
+    <!-- Main Banner -->
+    <section class="banner">
+
+        <div class="banner-content">
+
+            <div class="tagline">SMART CYBER SECURITY</div>
+
+            <h1>
+                Your Data, <span>Our Priority</span>
+            </h1>
+
+            <p>
+                Protect your valuable information with smart
+                data protection solutions. Keep your personal
+                files, sensitive information and digital identity
+                safe from unauthorized access and data loss.
+            </p>
+
+            <a href="#protection-process" class="btn">
+                Explore Data Security
+            </a>
+
+        </div>
+
+        <div class="banner-image">
+            <img src="images (3).jpg"    
+              alt="Data Protection">
+        </div>
+
+    </section>
+
+
+    <!-- Why Data Protection -->
+    <section class="importance">
+
+        <h2>Why Is Data Protection Important?</h2>
+
+        <p class="intro">
+            Data protection helps keep personal and business
+            information safe from unauthorized access,
+            misuse and accidental loss. It builds trust
+            and makes the digital world more secure.
+        </p>
+
+        <div class="importance-boxes">
+
+            <div class="importance-box">
+
+                <div class="icon">🔐</div>
+
+                <h3>Privacy</h3>
+
+                <p>
+                    Keep your personal and confidential
+                    information private and secure.
+                </p>
+
+            </div>
+
+
+            <div class="importance-box">
+
+                <div class="icon">☁️</div>
+
+                <h3>Backup</h3>
+
+                <p>
+                    Save copies of important files to
+                    prevent permanent data loss.
+                </p>
+
+            </div>
+
+
+            <div class="importance-box">
+
+                <div class="icon">🛡️</div>
+
+                <h3>Security</h3>
+
+                <p>
+                    Protect sensitive information from
+                    unauthorized users and cyber attacks.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Types of Data Protection -->
+    <section class="types">
+
+        <h2>Types of Data Protection</h2>
+
+        <p class="intro">
+            Different security methods help protect
+            information and make data management safer.
+        </p>
+
+
+        <div class="type-row">
+
+            <img src="images (18).jpg"
+                 alt="File Encryption">
+
+            <div class="type-content">
+
+                <h3>File Encryption</h3>
+
+                <p>
+                    Encryption converts important information
+                    into coded form. Only authorized people
+                    with the correct key can read the data.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="type-row">
+
+            
+            
+            <img src="images (20).jpg"
+                 alt="Cloud Protection">
+
+            <div class="type-content">
+
+                <h3>Cloud Protection</h3>
+
+                <p>
+                    Cloud protection helps store important
+                    information securely and allows users
+                    to recover their files when needed.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="type-row">
+
+            <img src="images (19).jpg"
+                 alt="Access Security">
+
+            <div class="type-content">
+
+                <h3>Access Security</h3>
+
+                <p>
+                    Access control ensures that only
+                    authorized users can view, manage
+                    or use sensitive information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Protection Process -->
+    <section class="process" id="protection-process">
+
+        <h2>How We Protect Your Data</h2>
+
+        <p class="intro">
+            Data protection follows different steps
+            to keep information safe and available.
+        </p>
+
+        <div class="process-list">
+
+            <div class="process-item">
+
+                <div class="number">01</div>
+
+                <h3>Identify Data</h3>
+
+                <p>
+                    Find important information
+                    that needs protection.
+                </p>
+
+            </div>
+
+
+            <div class="process-item">
+
+                <div class="number">02</div>
+
+                <h3>Secure Data</h3>
+
+                <p>
+                    Use encryption and
+                    security methods.
+                </p>
+
+            </div>
+
+
+            <div class="process-item">
+
+                <div class="number">03</div>
+
+                <h3>Monitor Access</h3>
+
+                <p>
+                    Check who can access
+                    sensitive information.
+                </p>
+
+            </div>
+
+
+            <div class="process-item">
+
+                <div class="number">04</div>
+
+                <h3>Recover Data</h3>
+
+                <p>
+                    Restore important files
+                    using secure backups.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="tips">
+
+        <h2>Protect Your Digital Identity</h2>
+
+        <p class="intro">
+            Follow these simple practices to keep
+            your personal information safe online.
+        </p>
+
+        <div class="tips-container">
+
+            <div class="tip-card">
+
+                <div class="icon">🔑</div>
+
+                <h3>Strong Passwords</h3>
+
+                <p>
+                    Create strong and unique passwords
+                    for your accounts. Never share
+                    your passwords with others.
+                </p>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="icon">🔄</div>
+
+                <h3>Regular Backups</h3>
+
+                <p>
+                    Keep backup copies of important
+                    documents, pictures and files
+                    to avoid losing your data.
+                </p>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="icon">🚫</div>
+
+                <h3>Avoid Unknown Links</h3>
+
+                <p>
+                    Do not open suspicious links
+                    or share personal information
+                    on untrusted websites.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Final Message -->
+        <div class="final-message">
+
+            <h2>Your Data, Your Responsibility!</h2>
+
+            <p>
+                Your information is valuable.
+                Make smart security choices,
+                protect your digital identity
+                and create a safer online environment.
+            </p>
+
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+<footer>
+    <h2>CyberAI</h2>
+    <p class="tagline">Smart Cyber Security for a Safer Digital Future</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ourservices.html">Services</a>
+        <a href="contactus.html">Contact</a>
+    </div>
+
+    <div class="footer-channels">
+        <a href="https://sans.edu" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            <span>SANS StormCast (Threat Feed)</span>
+        </a>
+
+        <a href="https://thecyberwire.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+            <span>The CyberWire (Briefing Hub)</span>
+        </a>
+
+        <a href="https://kaspersky.com" target="_blank" class="channel-link">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+            <span>Malware Attack Radar (Live Map)</span>
+        </a>
+    </div>
+
+    <!-- Social Section (From Image 2) -->
+    <p class="social-title">Learn More About Cyber Security</p>
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" class="facebook-link">Facebook</a>
+        <a href="https://youtube.com" target="_blank" class="youtube-link">YouTube</a>
+    </div>
+
+    <p class="copyright">
+        &copy; 2026 CyberAI | Smart Security for a Safer Digital Future. All rights reserved.
+    </p>
+</footer>  
+
+</body>
+</html>
+
+
+
+
+
+
+

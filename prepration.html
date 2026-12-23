@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The bag Lane</title>
+
+    <center><h1>Cretae home page</h1></center>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+    .navbar{
+        background-color: brown;
+        padding: 25px;
+    text-align: center;
+    }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+            margin-bottom:20px ;
+        }
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+gap:30px;
+list-style:none;
+}
+  .nav-links a{color: aliceblue;
+text-decoration: none;
+font-size: 18px;}      
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+.banner {width: 90%;
+height: 500px;
+margin: 30px auto;
+background-image: url("images (24).jpg");
+background-size: cover;
+background-position: center;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.banner h1{
+    color: aliceblue;
+    font-size: 35px;
+    background-color: black;
+    padding: 15px;
+}
+@media(max-width:600px){
+    .nav-links{flex-wrap: wrap;
+    gap:15px;}
+}
+
+
+
+
+ </style>
+</head>
+<body>
+    <nav class="navbar"><div class="logo">The bag Lane</div>
+<ul class="nav-links">
+        
+           <li><a href="about-us.html">Home</a></li>
+           <li></li> <a href="conatact-us.html">About</a></li>
+<li><a href="product-services">product-services</a></li>
+   <li><a href="feedback">feedback</a></li></ul>
+   </nav>
+   <div class="banner"><h1>The bag Lane</h1></div>
+   </body></html>
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The bag Lane</title>
+
+    <center><h1>Cretae home page</h1></center>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+    .navbar{
+        background-color: brown;
+        padding: 25px;
+    text-align: center;
+    }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #38bdf8;
+            margin-bottom:20px ;
+        }
+
+
+
+
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+gap:30px;
+list-style:none;
+}
+  .nav-links a{color: aliceblue;
+text-decoration: none;
+font-size: 18px;}      
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        
+        /* --- Products Section CSS --- */
+        .products-section {
+            width: 90%;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .products-section h2 {
+            font-size: 32px;
+            color: brown;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .product-card .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: brown;
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            background-color: brown;
+            color: aliceblue;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: #38bdf8;
+            color: #000;
+        }
+
+@media(max-width:600px){
+    .nav-links{flex-wrap: wrap;
+    gap:15px;}
+}
+
+
+
+
+ </style>
+</head>
+<body>
+    <header>
+    <div class="left-header">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-btn">☰ Menu</label>
+
+        <!-- Side Menubar (All Pages Links) -->
+        <div class="side-menu">
+            <label for="menu-toggle" class="close-btn">✖ Close</label>
+            <h3>CyberAI Navigation</h3>
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About Us</a>
+            <a href="ourservices.html">🛠️ Our Services</a>
+            <a href="aitools.html">🤖 AI Security Tools</a>
+            <a href="ethicalhacking.html">🛡️ Ethical Hacking</a>
+            <a href="digitalforensies.html">🔍 Digital Forensics</a>
+            <a href="cyberlaws.html">⚖️ Cyber Laws</a>
+            <a href="cybernews.html">📰 Latest Cyber News</a>
+            <a href="faq.html">❓ FAQ</a>
+            <a href="contactus.html">📞 Contact Us</a>
+           </div>
+
+        <div class="logo">CyberAI</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- First Dropdown: Services -->
+        <div class="dropdown">
+            <a href="ourservices.html">Services ▾</a>
+            <div class="dropdown-list">
+                <a href="threatdetection.html">Threat Detection</a>
+                <a href="mlware.html">Malware Detection</a>
+                <a href="dataprotection.html">Data Protection</a>
+                <a href="pishingawareness.html">Phishing Awareness</a>
+                <a href="cybersafetytips.html">Cyber Safety Tips</a>
+                <a href="privacyprotection.html">Privacy Protection</a>
+            </div>
+        </div>
+
+        <!-- Second Dropdown: Securities & Topics -->
+        <div class="dropdown">
+            <a href="explore.html">explore ▾</a>
+            <div class="dropdown-list">
+                <a href="networkscurity.html">Network Security</a>
+                <a href="cloudsecurity.html">Cloud Security</a>
+                <a href="emailsecurity.html">Email Security</a>
+                <a href="firewalsecurity.html">Firewall Security</a>
+                <a href="pasword.html">Password Security</a>
+                <a href="ethicalhacking.html">Ethical Hacking</a>
+                <a href="digitalforensies.html">Digital Forensics</a>
+                <a href="aitools.html">AI Tools</a>
+                <a href="cyberlaws.html">Cyber Laws</a>
+                <a href="cybernews.html">Latest Cyber News</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+
+        <a href="contactus.html">Contact</a>
+        
+        
+    </nav>
+</header>
+
+  
+   <div class="banner"><h1>The bag Lane</h1></div>
+    <section id="products" class="products-section">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="images (25).jpg" alt="Classic bag pack">
+                <h3>Classic bag pack</h3>
+                <p class="price">Rs. 3,500</p>
+                <button class="buy-btn">Order Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images (24).jpg" alt="leather Bag">
+                <h3>leather tools</h3>
+                <p class="price">Rs. 2,200</p>
+                <button class="buy-btn">Order Now</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images (21).jpg" alt="mini Crossbody">
+                <h3>mini Crossbody</h3>
+                <p class="price">Rs. 4,000</p>
+                <button class="buy-btn">Order Now</button>
+            </div>
+
+   </body></html>
+
+
+
+
+
+
